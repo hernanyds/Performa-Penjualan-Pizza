@@ -23,7 +23,7 @@ Proyek ini menganalisis performa penjualan pizza selama periode **Januari–Dese
 
 ---
 
-## 3. Cleaning Process
+## Cleaning Process
 
 Proses data cleaning dilakukan menggunakan Microsoft Excel agar data siap dianalisis dan divisualisasikan.
 
@@ -67,7 +67,6 @@ Contoh:
 | Total Revenue | Berapa total pendapatan dari seluruh penjualan pizza? | **$817,860.05** |
 | Total Orders | Berapa jumlah total pesanan yang diterima? | **21,350 pesanan** |
 | Average Order Value | Berapa rata-rata pendapatan dari setiap pesanan? | **$38.31** |
-| Quantity per Category | Kategori pizza mana yang paling banyak terjual? | **Classic: 14,888 pizza** |
 
 ### Rumus KPI
 
